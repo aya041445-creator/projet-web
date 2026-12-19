@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio – Eya Yahyaoui</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="en-tete" id="accueil">
+      <nav class="navigation" aria-label="Navigation principale">
+        <a href="#formation">Parcours</a>
+        <a href="#experiences">Expériences</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Réalisations</a>
+        <a href="#contact">Contact</a>
+        <button type="button" id="btn-theme" aria-label="Basculer le thème">🌙</button>
+      </nav>
+
+      <div class="presentation">
+        <div class="avatar" aria-hidden="true">EY</div>
+        <div>
+          <h1>Eya Yahyaoui</h1>
+          <p class="titre">L2 Business Intelligence – ESEN La Manouba</p>
+          <p>
+            Intéressée par l'analyse de données et le développement web, avec un focus sur
+            des interfaces lisibles et pratiques.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="formation">
+        <h2>Formation</h2>
+        <div class="grille">
+          <article class="carte">
+            <h3>Licence en Business Intelligence (L2)</h3>
+            <p>ESEN La Manouba – École Supérieure de l'Économie Numérique</p>
+            <p class="date">2025 – 2027</p>
+          </article>
+          <article class="carte">
+            <h3>Baccalauréat</h3>
+            <p>Établissement secondaire (section à préciser)</p>
+            <p class="date">2024</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experiences">
+        <h2>Expériences &amp; stages</h2>
+        <div class="grille">
+          <article class="carte">
+            <h3>Projets web académiques</h3>
+            <p>Développement de 5 applications en HTML, CSS et JS, mises en ligne via GitHub Pages.</p>
+            <p class="date">2026</p>
+          </article>
+          <article class="carte">
+            <h3>Stage en entreprise</h3>
+            <p>Emplacement réservé pour une future expérience professionnelle.</p>
+            <p class="date">—</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="competences">
+        <h2>Compétences</h2>
+        <ul class="liste-competences">
+          <li>
+            <span>HTML5</span>
+            <div class="barre"><div class="barre-remplie" data-niveau="80"></div></div>
+          </li>
+          <li>
+            <span>CSS3</span>
+            <div class="barre"><div class="barre-remplie" data-niveau="75"></div></div>
+          </li>
+          <li>
+            <span>JavaScript</span>
+            <div class="barre"><div class="barre-remplie" data-niveau="60"></div></div>
+          </li>
+          <li>
+            <span>Git / GitHub</span>
+            <div class="barre"><div class="barre-remplie" data-niveau="60"></div></div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="projets">
+        <h2>Projets</h2>
+        <div class="grille">
+          <article class="carte">
+            <h3>🍽️ Restaurant</h3>
+            <p>Page vitrine dotée d'un menu mobile.</p>
+            <a href="../restaurant/index.html">Consulter</a>
+          </article>
+          <article class="carte">
+            <h3>✅ To-Do List</h3>
+            <p>Liste de tâches avec persistance locale.</p>
+            <a href="../todo-list/index.html">Consulter</a>
+          </article>
+          <article class="carte">
+            <h3>🔄 Convertisseur</h3>
+            <p>Conversion de distances, masses et températures.</p>
+            <a href="../convertisseur/index.html">Consulter</a>
+          </article>
+          <article class="carte">
+            <h3>✊ Pierre-Feuille-Ciseaux</h3>
+            <p>Mini-jeu en solo face à l'ordinateur.</p>
+            <a href="../pierre-feuille-ciseaux/index.html">Consulter</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <form id="form-contact" class="carte" novalidate>
+          <div>
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" autocomplete="name" />
+            <span class="erreur" id="erreur-nom"></span>
+          </div>
+
+          <div>
+            <label for="email">Adresse e-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" />
+            <span class="erreur" id="erreur-email"></span>
+          </div>
+
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+            <span class="erreur" id="erreur-message"></span>
+          </div>
+
+          <button type="submit" class="bouton">Envoyer le message</button>
+          <p class="succes" id="succes" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>2026 – Eya Yahyaoui (ESEN La Manouba)</p>
+    </footer>
+
+    <button type="button" id="btn-haut" class="btn-haut" aria-label="Remonter en haut de la page">↑</button>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
