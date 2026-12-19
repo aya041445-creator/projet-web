@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Outil de conversion</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Outil de conversion</h1>
+      <p>Distances, poids et degrés</p>
+    </header>
+
+    <main>
+      <section class="carte" aria-label="Convertisseur">
+        <div class="champ">
+          <label for="categorie">Type de grandeur</label>
+          <select id="categorie">
+            <option value="longueur">Longueur</option>
+            <option value="masse">Masse</option>
+            <option value="temperature">Température</option>
+          </select>
+        </div>
+
+        <div class="champ">
+          <label for="valeur">Montant ou mesure</label>
+          <input
+            type="text"
+            id="valeur"
+            inputmode="decimal"
+            placeholder="Exemple : 12,5"
+            autocomplete="off"
+          />
+          <p class="erreur" id="erreur" role="alert"></p>
+        </div>
+
+        <div class="unites">
+          <div>
+            <label for="unite-depart">Origine</label>
+            <select id="unite-depart"></select>
+          </div>
+
+          <button
+            type="button"
+            id="btn-inverser"
+            class="btn-inverser"
+            aria-label="Permuter les unités"
+          >
+            ⇄
+          </button>
+
+          <div>
+            <label for="unite-arrivee">Cible</label>
+            <select id="unite-arrivee"></select>
+          </div>
+        </div>
+
+        <p class="resultat" id="resultat" role="status">
+          Entrez une valeur pour afficher la conversion.
+        </p>
+      </section>
+    </main>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
