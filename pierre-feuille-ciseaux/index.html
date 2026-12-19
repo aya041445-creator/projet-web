@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chifoumi – 5 points</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Chifoumi</h1>
+      <p>Première manche à 5 victoires.</p>
+    </header>
+
+    <main>
+      <section class="scores" aria-label="Tableau des scores">
+        <div class="score score-joueur">
+          <span>Joueur</span>
+          <strong id="score-joueur">0</strong>
+        </div>
+        <div class="score score-ordi">
+          <span>Machine</span>
+          <strong id="score-ordi">0</strong>
+        </div>
+      </section>
+
+      <section class="arene" aria-live="polite">
+        <p class="geste" id="geste-joueur">❔</p>
+        <p class="message" id="message">Sélectionnez une option pour démarrer.</p>
+        <p class="geste" id="geste-ordi">❔</p>
+      </section>
+
+      <div class="choix" role="group" aria-label="Actions disponibles">
+        <button type="button" class="btn-choix" data-choix="pierre">
+          <span class="emoji">✊</span>Pierre
+        </button>
+        <button type="button" class="btn-choix" data-choix="feuille">
+          <span class="emoji">✋</span>Feuille
+        </button>
+        <button type="button" class="btn-choix" data-choix="ciseaux">
+          <span class="emoji">✌️</span>Ciseaux
+        </button>
+      </div>
+
+      <button type="button" class="btn-reset" id="btn-reset">Nouvelle partie</button>
+
+      <section class="historique">
+        <h2>Journal des manches</h2>
+        <ol id="historique"></ol>
+      </section>
+    </main>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
