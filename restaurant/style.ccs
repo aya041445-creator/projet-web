@@ -1,0 +1,190 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap");
+
+:root {
+  --bg-canvas: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-item: #f8fafc;
+  --ink-primary: #0f172a;
+  --ink-muted: #475569;
+  --border-subtle: #cbd5e1;
+  --accent: #0f766e;
+  --accent-hover: #115e59;
+  --error: #b91c1c;
+  --success: #15803d;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background: linear-gradient(155deg, #f1f5f9 0%, #e2e8f0 100%);
+  background-attachment: fixed;
+  color: var(--ink-primary);
+}
+
+/* En-tête et navigation (mobile d'abord) */
+.en-tete {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: .85rem 1.1rem;
+  background: var(--bg-card);
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, .05);
+}
+
+.logo {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+  text-decoration: none;
+}
+
+.btn-menu {
+  padding: .35rem .75rem;
+  font-size: 1.4rem;
+  background: var(--bg-item);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.menu {
+  display: none;
+  width: 100%;
+  flex-direction: column;
+  gap: .4rem;
+  margin-top: .8rem;
+}
+.menu.ouvert { display: flex; }
+
+.menu a {
+  padding: .6rem .95rem;
+  border-radius: 8px;
+  background: var(--bg-item);
+  color: var(--ink-muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+.menu a:hover { background: var(--accent); color: #ffffff; }
+
+/* Contenu principal */
+main { max-width: 1000px; margin: 0 auto; padding: 0 1rem; }
+
+.accueil { text-align: center; padding: 3rem 1rem; }
+.accueil h1 {
+  margin: 0 0 .5rem;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 8vw, 3.1rem);
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+}
+.accueil p { color: var(--ink-muted); max-width: 560px; margin: 0 auto; }
+
+.section {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background: var(--bg-card);
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, .05);
+}
+.section h2 {
+  margin-top: 0;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  color: var(--ink-primary);
+}
+
+.bouton {
+  display: inline-block;
+  margin-top: 1.1rem;
+  padding: .8rem 1.5rem;
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background: var(--accent);
+  border: 0;
+  border-radius: 10px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.bouton:hover { background: var(--accent-hover); }
+
+/* Carte des plats */
+.plats { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+.plat {
+  padding: 1.1rem;
+  background: var(--bg-item);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  text-align: center;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.plat:hover { transform: translateY(-4px); box-shadow: 0 10px 20px rgba(15, 23, 42, .08); }
+.image-plat { margin: 0; font-size: 3rem; }
+.plat h3 { margin: .35rem 0; font-family: "Plus Jakarta Sans", system-ui, sans-serif; }
+.plat p { color: var(--ink-muted); }
+.prix { font-size: 1.2rem; font-weight: 700; color: var(--accent); }
+
+/* Formulaire */
+.formulaire .champ { margin-top: .85rem; }
+.formulaire label { display: block; margin-bottom: .3rem; font-weight: 600; }
+.formulaire input {
+  width: 100%;
+  padding: .75rem 1rem;
+  font: inherit;
+  border: 1.5px solid var(--border-subtle);
+  border-radius: 10px;
+  background: var(--bg-item);
+  color: var(--ink-primary);
+}
+.formulaire input:focus { outline: none; border-color: var(--accent); background: var(--bg-card); }
+.erreur { display: block; min-height: 1.1rem; margin-top: .25rem; color: var(--error); font-size: .86rem; font-weight: 600; }
+.succes { color: var(--success); font-weight: 600; }
+
+/* Pied de page */
+.pied {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-top: 2.5rem;
+  padding: 1.6rem 1.2rem;
+  background: var(--bg-card);
+  border-top: 1px solid #e2e8f0;
+  text-align: center;
+}
+.pied h2 { margin: 0 0 .45rem; font-size: 1.1rem; font-family: "Plus Jakarta Sans", system-ui, sans-serif; color: var(--ink-primary); }
+.pied p { margin: .2rem 0; color: var(--ink-muted); }
+
+button:focus-visible, input:focus-visible, a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Tablette */
+@media (min-width: 600px) {
+  .plats { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Ordinateur */
+@media (min-width: 800px) {
+  .btn-menu { display: none; }
+  .menu { display: flex; flex-direction: row; width: auto; margin-top: 0; }
+  .plats { grid-template-columns: repeat(3, 1fr); }
+  .pied { flex-direction: row; justify-content: space-around; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plat { transition: none; }
+  html { scroll-behavior: auto; }
+}
