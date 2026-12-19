@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestionnaire de tâches</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Liste des tâches</h1>
+      <p id="compteur" aria-live="polite">0 tâche restante</p>
+    </header>
+
+    <main>
+      <div class="zone-saisie">
+        <form id="form-tache" class="form-tache" novalidate>
+          <label for="champ-tache" class="cache">Saisir une tâche</label>
+          <input
+            id="champ-tache"
+            type="text"
+            placeholder="Nouvelle tâche à faire…"
+            autocomplete="off"
+          />
+          <button type="submit">Ajouter</button>
+        </form>
+        <p id="erreur" class="erreur" role="alert"></p>
+      </div>
+
+      <div class="filtres" role="group" aria-label="Filtrer les tâches">
+        <button type="button" class="filtre actif" data-filtre="toutes">Toutes</button>
+        <button type="button" class="filtre" data-filtre="actives">Actives</button>
+        <button type="button" class="filtre" data-filtre="terminees">Terminées</button>
+      </div>
+
+      <ul id="liste" class="liste"></ul>
+      <p id="vide" class="vide">Aucune tâche enregistrée.</p>
+    </main>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
