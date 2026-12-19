@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap");
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  min-height: 100vh;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background: linear-gradient(155deg, #f1f5f9 0%, #e2e8f0 100%);
+  background-attachment: fixed;
+  color: #1e293b;
+}
+
+header { text-align: center; margin-bottom: 1.75rem; }
+header h1 {
+  margin: 0 0 .5rem;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.9rem, 6vw, 2.75rem);
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+header p { margin: 0; font-weight: 500; color: #475569; }
+
+.carte {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, .06);
+}
+.carte h2 {
+  margin-top: 0;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: 1.2rem;
+  color: #0f172a;
+}
+.carte ul { list-style: none; margin: 0; padding: 0; }
+.carte li {
+  margin-bottom: .65rem;
+  padding: .85rem 1rem;
+  background: #f8fafc;
+  border-left: 4px solid #0f766e;
+  border-radius: 8px;
+}
+.carte li:last-child { margin-bottom: 0; }
+
+a { color: #0f766e; font-weight: 600; text-decoration: none; }
+a:hover { text-decoration: underline; }
